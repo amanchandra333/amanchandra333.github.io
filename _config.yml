@@ -8,8 +8,9 @@ description: Just Another Potterhead.
 external-image: false
 picture: assets/images/profile.jpg
 
-url: http://amanchandra333.github.io
-# your url: http://USERNAME.github.io
+# Custom domain (see CNAME). Switch to https:// once DNS points at the current
+# GitHub Pages IPs and "Enforce HTTPS" is enabled in the repository settings.
+url: http://amanchandra.in
 plugins:
   - jekyll-sitemap
 
@@ -21,10 +22,11 @@ highlighter: rouge
 # and specify source (external or local).
 resume: true
 resume-external: false
-resume-url: /amanchandraCV.pdf
+resume-url: amanchandraCV.pdf
 
 # To enable google analytics, supply your token below
-analytics-google: 'UA-85968481-1'
+# (the old Universal Analytics property stopped collecting data in July 2023)
+# analytics-google: 'UA-XXXXXXXX-X'
 
 # To enable piwik tracking, supply your url & site ID below
 # analytics-piwik-url: 'piwik.my-host.com'
