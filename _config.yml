@@ -1,4 +1,5 @@
 # main text of home
+title: Aman Chandra
 name: Aman Chandra
 bio: Software Developer. Robotics Enthusiast. Potterhead.
 
@@ -8,11 +9,13 @@ description: Just Another Potterhead.
 external-image: false
 picture: assets/images/profile.jpg
 
+# your site color theme, true for dark theme,
+# false to light theme, auto to switch with system.
+dark-theme: false
+
 # Custom domain (see CNAME). Switch to https:// once DNS points at the current
 # GitHub Pages IPs and "Enforce HTTPS" is enabled in the repository settings.
 url: http://amanchandra.in
-plugins:
-  - jekyll-sitemap
 
 permalink: /:title/
 baseurl: "/"
@@ -27,10 +30,6 @@ resume-url: amanchandraCV.pdf
 # To enable google analytics, supply your token below
 # (the old Universal Analytics property stopped collecting data in July 2023)
 # analytics-google: 'UA-XXXXXXXX-X'
-
-# To enable piwik tracking, supply your url & site ID below
-# analytics-piwik-url: 'piwik.my-host.com'
-# analytics-piwik-id: 1
 
 # if you don't want comments in your posts, leave categories empty
 disqus:
@@ -57,16 +56,12 @@ authors:
         bio: Software Developer. Robotics Enthusiast. Potterhead.
         external-image: false
         picture: assets/images/profile.jpg
-        #twitter: amanchandra333
+        twitter: amanchandra333
 
 # do you want a larger site? change the option below
 # options: [normal, large] | default: normal
 # normal = 560px / large = 810px
 width: normal
-
-# if you don't need pagination, comment the *paginate* configs below
-# paginate: 5
-# paginate_path: "blog/:num/"
 
 # if you don't need projects, comment the *projects* configs below
 projects: false
@@ -93,11 +88,36 @@ show-author: true
 # do you want some animations?
 animation: true
 
-gems:
+# add default values to specific pages or layouts
+defaults:
+  - scope:
+      path: "" # an empty string here means all files in the project
+      layout: "post"
+    values:
+      # setting all post to not hidden by default,
+      # can be overridden in the front matter for a specific post
+      hidden: false
+
+plugins:
   - jekyll-seo-tag
   - jekyll-gist
   - jekyll-feed
   - jemoji
+  - jekyll-sitemap
 
-jekyll-mentions:
-    base_url: https://github.com
+compress_html:
+  ignore:
+    envs:
+      - development
+      - stage
+
+exclude:
+  [
+    "README.md",
+    "Gemfile",
+    "Gemfile.lock",
+    "FAQ.md",
+    "CONTRIBUTION.md",
+    "docker-compose.yml",
+    "vendor",
+  ]

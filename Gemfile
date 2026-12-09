@@ -1,5 +1,11 @@
-source 'http://rubygems.org'
+source 'https://rubygems.org'
 
-gem 'github-pages'
-gem 'html-proofer'
-gem 'jekyll-sitemap'
+group :jekyll_plugins do
+    gem 'github-pages'
+    gem 'jekyll-feed'
+    gem 'jekyll-gist'
+    gem 'jekyll-seo-tag'
+    gem 'jemoji'
+end
+
+gem "webrick"
