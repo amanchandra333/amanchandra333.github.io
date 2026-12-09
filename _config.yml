@@ -15,7 +15,7 @@ dark-theme: false
 
 # Custom domain (see CNAME). Switch to https:// once DNS points at the current
 # GitHub Pages IPs and "Enforce HTTPS" is enabled in the repository settings.
-url: http://amanchandra.in
+url: https://amanchandra.in
 
 permalink: /:title/
 baseurl: "/"
